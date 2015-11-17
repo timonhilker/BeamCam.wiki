@@ -1,13 +1,13 @@
 Welcome to the BeamCam wiki!
 
-==Summary of BeamTrack Camera == 
+## Summary of BeamTrack Camera 
 A summary of the BeamTrack Cameras and their software used for monitoring beams after mirrors
-</onlyinclude>
+
 
 TODO: General description
 
 
-== Software wishlist ==
+## Software wishlist
 * Option to save images and time traces
 * Background subtraction
 * Set zoom y on time traces when changing parameter
