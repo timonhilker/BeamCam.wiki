@@ -1,13 +1,17 @@
 Welcome to the BeamCam wiki!
 
 ## Summary of BeamTrack Camera 
-A summary of the BeamTrack Cameras and their software used for monitoring beams after mirrors
-
+A summary of the BeamTrack Cameras and their software used for monitoring beams after mirrors. For brief intro see Manual file
 
 TODO: General description
 
+TODO: Description of current status 
 
 ## Software wishlist
+### Drivers
+* Add drivers for other cameras
+
+### GUI
 * Option to save images and time traces
 * Background subtraction
 * Set zoom y on time traces when changing parameter
