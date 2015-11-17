@@ -7,6 +7,13 @@ TODO: General description
 
 TODO: Description of current status 
 
+## Buglist
+* Camera connection gets lost after a while 
+
+  ERROR: condition "*fpp_images is_not null" is not met 
+
+
+
 ## Software wishlist
 ### Drivers
 * Add drivers for other cameras
